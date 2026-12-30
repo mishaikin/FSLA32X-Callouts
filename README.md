@@ -5,9 +5,9 @@
 Hear **100 knots**, **V1** and **Rotate** during takeoff in the Flight Sim Labs A321 for Microsoft Flight Simulator 2024. The app reads V1, VR and V2 from the aircraft's MCDU. It uses indicated airspeed from FSUIPC7 to time the calls. V2 is displayed for reference.
 
 ### [▶ Watch the video demonstration on YouTube](https://youtu.be/CzL6NYyNyuk)
-
-
-
+  
+   
+   
 ![The app and the aircraft's PERF TAKEOFF page both show V1 139, VR 144 and V2 150 kt](images/live.png)
 
 [English guide](guides/README-EN.txt) · [Ръководство на български](guides/README.txt) · [Freeware terms](FREEWARE.md) · [Release history](CHANGELOG.md)
